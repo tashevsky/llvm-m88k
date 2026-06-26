@@ -11,6 +11,8 @@
 //
 //===----------------------------------------------------------------------===//
 
+#include <cstdint>
+
 #include "AMDGPUMCTargetDesc.h"
 #include "AMDGPUELFStreamer.h"
 #include "AMDGPUInstPrinter.h"

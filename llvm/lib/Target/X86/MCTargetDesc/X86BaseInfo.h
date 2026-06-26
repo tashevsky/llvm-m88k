@@ -16,6 +16,8 @@
 #ifndef LLVM_LIB_TARGET_X86_MCTARGETDESC_X86BASEINFO_H
 #define LLVM_LIB_TARGET_X86_MCTARGETDESC_X86BASEINFO_H
 
+#include <cstdint>
+
 #include "X86MCTargetDesc.h"
 #include "llvm/MC/MCInstrDesc.h"
 #include "llvm/Support/DataTypes.h"
